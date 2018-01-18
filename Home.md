@@ -1,1 +1,1 @@
-Welcome to the computegraphlib wiki!
+You can find a report detailing the fundamental concepts and some performance measurements [here](files/report.pdf).
